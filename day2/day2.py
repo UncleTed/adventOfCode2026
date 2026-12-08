@@ -1,20 +1,25 @@
 import math
+
 file_name = "long.txt"
+
 
 class Waypoints:
     def __init__(self) -> None:
-        self.waypoint = ["r","o","y","g","b","v"]
+        self.waypoint = ["r", "o", "y", "g", "b", "v"]
 
     def __getitem__(self, key):
         pass
+
 
 def get_input(file_name: str) -> list[str]:
     with open(file_name) as f:
         lines = [line.rstrip() for line in f]
     return lines
 
+
 # waypoints = ["r","o","y","g","b","v"]
 waypoints = "roygbv"
+
 
 def day1():
     current_location = "r"
@@ -30,11 +35,12 @@ def day1():
         current_location = desired_location
     print(total_distance)
 
+
 def day2():
     pass
-
 
 
 if __name__ == "__main__":
     day1()
     day2()
+
