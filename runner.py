@@ -57,7 +57,7 @@ def get_sample_data(day, year=2026):
 
 if __name__ == "__main__":
     print_leader_board()
-    day = 3
+    day = 6
     make_day_folder(day)
     get_input_file(day)
     get_sample_data(day)
