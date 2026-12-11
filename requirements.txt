@@ -2,4 +2,6 @@ requests
 secret
 bs4
 python-dotenv
-
+networkx
+matplotlib
+PyQt6
