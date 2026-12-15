@@ -3,3 +3,6 @@ secret
 bs4
 python-dotenv
 networkx
+matplotlib
+PyQt6
+ply

@@ -16,8 +16,6 @@ def get_input(file_name: str) -> list[str]:
         lines = [line.rstrip() for line in f]
     return lines
 
-
-# waypoints = ["r","o","y","g","b","v"]
 waypoints = "roygbv"
 
 
@@ -33,11 +31,20 @@ def day1():
             total_distance += len(waypoints) + d
         print(f"{desired_location} -> {d} -> {total_distance}")
         current_location = desired_location
-    print(total_distance)
+    print("day 1: ", total_distance)
+
+
+def sort_me(x):
+    index = waypoints.index(x)
+    if index == 0:
+        return 0
+    else:
+        return len(waypoints) - index
 
 
 def day2():
     pass
+
 
 
 if __name__ == "__main__":
